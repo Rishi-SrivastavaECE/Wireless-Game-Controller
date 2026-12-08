@@ -656,7 +656,7 @@ function showLink() {
 window.addEventListener("contextmenu", e => e.preventDefault());
 
 // Belt and braces: stop touch-hold from turning into selection or a menu
-document.querySelectorAll("[data-command], .calibrate, #start").forEach(el => {
+document.querySelectorAll("[data-command]").forEach(el => {
     el.addEventListener("touchstart", e => e.preventDefault(), { passive: false });
 });
 sendLoop();

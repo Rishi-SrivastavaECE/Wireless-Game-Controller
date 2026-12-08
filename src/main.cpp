@@ -102,8 +102,18 @@ void setup() {
   Serial.println(server.isRunning() ? "yes" : "no");
 }
 
-void loop() {server.loop();
-  if (millis() - ctl.lastUpdate > 500) {
+void loop() {
+  server.loop();
+
+  if (millis() - ctl.lastUpdate > 500) {      // failsafe first, so the output reflects it
     ctl.accelerate = ctl.reverse = ctl.jump = ctl.boost = false;
     ctl.steering = 0;
-  }}
+  }
+
+  static uint32_t lastTx = 0;
+  if (millis() - lastTx >= 20) {              // 50 lines per second
+    lastTx = millis();
+    Serial.printf("S,%.1f,%d,%d,%d,%d\n",
+                  ctl.steering, ctl.accelerate, ctl.reverse, ctl.jump, ctl.boost);
+  }
+}
