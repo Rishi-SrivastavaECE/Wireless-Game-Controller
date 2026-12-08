@@ -255,7 +255,7 @@ The article walks through each of these in detail.
 
 ## License
 
-*[Add a license file, e.g. MIT, and mention it here.]*
+MIT License
 
 ## Credits
 
