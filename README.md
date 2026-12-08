@@ -10,6 +10,8 @@ Built for the [SiliconPen](https://www.siliconpen.com) ESP32 series.
 - **Want to understand how and why it works?** Read the article: **[Part 2: Build a Wi-Fi Game Controller with ESP32](#)** *(link coming soon)*, which builds this project step by step and ends with a "Make it your own" toolkit for building controllers for any game.
 - **New to ESP32 Wi-Fi?** Start with the previous article: [ESP32 Wi-Fi: From Fundamentals to Implementation](https://www.siliconpen.com/posts/esp32-wi-fi-from-fundamentals-to-implementation.html).
 
+Check if the motion sensor in your phone is available to use: https://rishi-srivastavaece.github.io/motion-controller-test/
+
 ---
 
 ## How it works
