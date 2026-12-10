@@ -121,7 +121,7 @@ Find your ESP32's port:
 python -m serial.tools.list_ports
 ```
 
-Open the Python script in `bridge/` and set `PORT` to your port (for example `"COM3"` on Windows or `"/dev/ttyUSB0"` on Linux). Then run it:
+Open the Python script in `bridge/` and set `PORT` to your port (for example `"COM3"` on Windows or `"/dev/ttyUSB0"` on Linux). The script has been updated with auto port detection, set the port manually if that doesn't work. Then run it:
 
 ```bash
 python bridge/key.py
